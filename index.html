@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>X_Zone_Official</title>
+    
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="logo" id="websiteTitle">X_Zone_Official</h1>
+            <p class="tagline" id="websiteTagline"></p>
+        </header>
+
+        <div class="profile-section">
+            <div class="profile-img-container">
+                <img src="https://i.ibb.co.com/1tcbDsGf/a673af05f3d3264e5cc2d955a91c361b.jpg" alt="JAKIR AHMED" class="profile-img" id="profileImage">
+            </div>
+            <div class="about" id="aboutText">
+                <p></p>
+            </div>
+        </div>
+
+        <h2 class="section-title">ALL FILES</h2>
+        
+        <div class="download-grid" id="downloadGrid">
+            <div class="loading">
+                <div class="loading-spinner"></div>
+                <p>Loading downloads...</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Follow Me</h2>
+        
+        <div class="social-links-premium">
+            <a href="https://www.tiktok.com/@x_zone_official?_r=1&_t=ZS-91PxN3rUSYS" class="social-btn-premium tiktok" target="_blank">
+                <i class="fab fa-tiktok"></i>
+                TikTok
+            </a>
+            
+            <a href="https://www.youtube.com/@X_Zone_Official_320" class="social-btn-premium youtube" target="_blank">
+                <i class="fab fa-youtube"></i>
+                YouTube
+            </a>
+            
+            <a href="https://www.facebook.com/profile.php?id=100076207670665" class="social-btn-premium facebook" target="_blank">
+                <i class="fab fa-facebook-f"></i>
+                Facebook
+            </a>
+        </div>
+    </div>
+
+    <button class="support-btn" id="supportBtn">
+        <i class="fas fa-headset"></i> Chat
+    </button>
+
+    <div class="ios-modal" id="iosModal">
+        <div class="ios-modal-content">
+            <div class="ios-modal-header">
+                <button class="ios-modal-close" id="iosModalClose">&times;</button>
+                <h3 class="ios-modal-title" id="iosModalTitle">File Details</h3>
+                <p class="ios-modal-subtitle" id="iosModalSubtitle">Download information</p>
+            </div>
+            
+            <div class="ios-modal-body">
+                <div class="timestamp" style="margin-bottom: 15px;">
+                    <i class="far fa-clock"></i> <span id="iosModalTime">Loading...</span>
+                </div>
+                
+                <div id="iosPasswordSection" class="password-section" style="display: none;">
+                    <div class="password-label">Password</div>
+                    <div class="password-value" id="iosModalPassword">No password</div>
+                </div>
+            </div>
+            
+            <div class="ios-modal-footer" id="iosModalFooter">
+                <!-- Download buttons will be added here dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <div class="update-modal" id="updateModal">
+        <div class="update-modal-content">
+            <h3 class="update-modal-title">গুরুত্বপূর্ণ ঘোষণা! 📢</h3>
+            <p class="update-modal-message">
+                প্রিয় ব্যবহারকারীরা,
+আমাদের ওয়েবসাইটে আপডেট কাজ চলছে।
+খুব শীঘ্রই নতুন আপডেট ভার্সন প্রকাশ করা হবে উন্নত ফিচারসহ।
+আমাদের সাথে থাকার জন্য ধন্যবাদ। 💛</p>
+            <button class="update-modal-btn" id="updateModalCloseBtn">
+                OK, বুঝেছি
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 X_Zone_Official</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
